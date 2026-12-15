@@ -33,8 +33,7 @@
 ## About
 
 I develop physics-informed neural networks and related deep-learning architectures
-for nonlinear partial differential equations, with applications in fluid mechanics,
-reactive flows and thermoacoustics. My work centers on architectural design,
+for nonlinear partial differential equations, with applications in fluid mechanics. My work centers on architectural design,
 training stability and physical consistency, often without labeled data.
 
 ## Research Focus
