@@ -56,7 +56,6 @@ Mechanical Engineering researcher working at the intersection of **applied mathe
 ### 🛠️ Technical Competencies
 
 - **Core Domains:** Scientific Computing · Numerical Methods · Physics-Based Modeling · Deep Learning
-- **Languages & Frameworks:** Python, PyTorch / JAX, C++, MATLAB, OpenFOAM *(قابل تکمیل)*
 
 ---
 
