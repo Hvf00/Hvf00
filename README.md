@@ -57,7 +57,7 @@ Application Domains
 | Scientific Codes   | FORTRAN · C/C++ · MATLAB                   |
 | CFD                | ANSYS Fluent                               |
 
-## Selected Publications
+## Publications
 
 Neural network & SciML
 
@@ -69,13 +69,13 @@ Neural network & SciML
    Physics of Fluids, 2027.
 3. H. V. Farahani, A. M. Tahsini,
    *A Novel Physics-Informed Neural Network Architecture for Solving Nonlinear PDEs in Fluid Mechanics without Labeled Data*,
-   Engineering with Computers.
+   Engineering with Computers, 2026.
 
 Reactive flows & thermofluids
 
 4. H. V. Farahani, A. M. Tahsini,
    *Hydrogen and Methane Combustion Instabilities in Rijke Tube: Impacts of Equivalence Ratio on Beating and Limit Cycle Oscillations*,
-   International Journal of Engine Research.
+   International Journal of Engine Research, 2026.
 5. H. V. Farahani, A. M. Tahsini, A. H. S. Ilkhechi,
    *Hydrogen peroxide droplet gasification and decomposition: Classic evaporation model vs. conjugate model*,
    Thermal Science and Engineering Progress, 2024.
